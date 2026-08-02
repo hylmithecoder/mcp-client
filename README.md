@@ -8,7 +8,7 @@ It provides tools discovery (`tools/list`), execution (`tools/call`), direct she
 
 ## 🚀 Features
 
-- **C++ MCP Server Integration**: Connects to the C++ MCP server endpoint (default: `http://103.127.132.231:16165/mcp`).
+- **C++ MCP Server Integration**: Connects to the C++ MCP server endpoint (default: `http://yourdomain/mcp`).
 - **Flexible `.env` Configuration**: Resolves credentials (`MCP_URL`, `MCP_CLIENT_ID`, `MCP_CLIENT_SECRET`) from `~/.mcp_client/.env`, local `.env`, or environment variables.
 - **Safe Python Execution**: Bypasses shell quoting and heredoc indentation bugs on remote servers using a clean Base64 encoder pipeline (`echo "<base64>" | base64 -d | python3`).
 - **Standalone Binary Output**: Easily compile into a self-contained executable binary with `bun run build`.
@@ -29,7 +29,7 @@ bun install
 Create `~/.mcp_client/.env` or a local `.env` file:
 
 ```env
-MCP_URL=http://103.127.132.231:16165/mcp
+MCP_URL=http://yourdomain/mcp
 MCP_CLIENT_ID=admin123
 MCP_CLIENT_SECRET=admin123
 ```
