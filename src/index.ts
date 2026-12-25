@@ -1,3 +1,4 @@
+import pkg from "../package.json";
 import { loadConfig } from "./config";
 import { McpClient } from "./mcpClient";
 import { colors } from "./colors";
@@ -15,6 +16,11 @@ async function main() {
 
     if (args.length === 0 || args[0] === "help" || args[0] === "--help" || args[0] === "-h") {
         showHelp(config);
+        return;
+    }
+
+    if (args[0] === "version" || args[0] === "--version" || args[0] === "-v") {
+        console.log(`mcp-client v${pkg.version}`);
         return;
     }
 
